@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#0d100f" />
+    <meta name="description" content="DSO-wise outstanding, aging and payment entry." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Outstanding" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" href="./icon.svg" />
+    <title>Outstanding — Ibaadat</title>
+    <script type="module" crossorigin src="./assets/index-BebwmedU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-1JEkpnRv.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+<div class="app">
+ <header class="topbar">
+  <button class="hamb" id="hambBtn" type="button" aria-label="Menu" aria-expanded="false">
+   <span></span><span></span><span></span>
+  </button>
+  <div class="tbrand"><span class="bi">OS</span><span class="tbn">Outstanding</span></div>
+  <div class="tbwho" id="tbWho"></div>
+ </header>
+ <div class="scrim hide" id="scrim"></div>
+ <aside class="side" id="side">
+  <div class="brand">
+   <button class="drawerx" id="drawerX" type="button" aria-label="Close menu">×</button>
+   <div class="bi">OS</div>
+   <div><div class="bn">Ibaadat</div><div class="bs">Outstanding</div></div>
+  </div>
+  <nav id="nav"></nav>
+  <div class="sgap"></div>
+  <div class="sfoot">
+   <button class="sbtn pri" id="payBtn" type="button">+ Record payment</button>
+   <button class="sbtn" id="csvBtn" type="button">Export CSV</button>
+   <button class="sbtn" id="themeBtn" type="button">Light mode</button>
+   <div class="syncpill off" id="syncPill">Not connected</div>
+   <div class="whoami hide" id="whoami"></div>
+   <button class="sbtn hide" id="signOutBtn" type="button">Sign out</button>
+  </div>
+ </aside>
+
+ <main class="main">
+  <div class="ph">
+   <h1 id="pgTitle">All Outstanding</h1>
+   <div class="phs" id="pgSub"></div>
+   <div class="phm" id="asof"></div>
+  </div>
+
+  <div id="dbbnr" class="bnr warn hide"><span class="ico">!</span><div id="dbbnrtxt"></div></div>
+
+  <div class="searchrow" id="searchrow">
+   <input type="search" class="srch" id="q" placeholder="Search any party — name or code" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" data-form-type="other">
+   <select id="fdso"><option value="">All DSOs</option></select>
+   <button class="btn" id="clrBtn" type="button">Clear</button>
+  </div>
+  <div class="pills" id="fage"></div>
+
+  <section id="v-ov"></section>
+  <section id="v-overview" class="hide"></section>
+  <section id="v-dso" class="hide"></section>
+  <section id="v-dispute" class="hide"></section>
+  <section id="v-kanik" class="hide"></section>
+  <section id="v-pdc" class="hide"></section>
+  <section id="v-coll" class="hide"></section>
+  <section id="v-upload" class="hide"></section>
+  <section id="v-staff" class="hide"></section>
+  <section id="v-settings" class="hide"></section>
+ </main>
+</div>
+<div class="tip" id="tip"></div>
+<div class="loginoverlay hide" id="loginOverlay"><div class="loginbox" id="loginBox"></div></div>
+<dialog id="payDlg">
+ <div class="dh"><h3>Record payment</h3>
+  <button class="btn sm" type="button" id="payX">Close</button></div>
+ <div class="db">
+  <label class="fl" for="pParty">Choose the party <span>*</span></label>
+  <input type="text" id="pParty" list="partyList" placeholder="Type party name or code…" autocomplete="off" style="width:100%">
+  <datalist id="partyList"></datalist>
+  <div id="payHost" style="margin-top:14px"></div>
+ </div>
+</dialog>
+  </body>
+</html>
